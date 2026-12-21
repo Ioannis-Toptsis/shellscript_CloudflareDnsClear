@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧹 Cloudflare DNS Clear
+# Cloudflare DNS Clear
 
 **Deletes every DNS record of a Cloudflare zone in one go**
 
@@ -9,7 +9,7 @@
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-API%20v4-F38020?logo=cloudflare&logoColor=white)
 ![License](https://img.shields.io/badge/license-free%20to%20use-blue)
 
-[🇬🇧 English](#english) · [🇩🇪 Deutsch](#deutsch)
+[English](#english) · [Deutsch](#deutsch)
 
 </div>
 
@@ -17,7 +17,7 @@
 
 <a id="english"></a>
 
-## 🇬🇧 English
+## English
 
 ### Overview
 
@@ -88,7 +88,7 @@ Finished and working. Provided without an explicit license, free to use at your 
 
 <a id="deutsch"></a>
 
-## 🇩🇪 Deutsch
+## Deutsch
 
 ### Überblick
 
@@ -158,5 +158,5 @@ Fertig und funktioniert. Ohne ausdrückliche Lizenz frei nutzbar, auf eigene Ver
 ---
 
 <div align="center">
-<sub>Made with ❤️ by <b>Ioannis Toptsis (Janni)</b> · <a href="https://janni.fun">janni.fun</a> · <a href="https://janni.fun/discord">Discord</a></sub>
+<sub>Made by <b>Ioannis Toptsis (Janni)</b> · <a href="https://janni.fun">janni.fun</a> · <a href="https://janni.fun/discord">Discord</a></sub>
 </div>
